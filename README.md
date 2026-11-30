@@ -11,7 +11,7 @@
 [![smithery badge](https://smithery.ai/badge/philidor/defi)](https://smithery.ai/servers/philidor/defi)
 [![LobeHub](https://lobehub.com/badge/mcp/philidor-labs-philidor-mcp)](https://lobehub.com/mcp/philidor-labs-philidor-mcp)
 
-Search 700+ DeFi vaults across Morpho, Aave, Yearn, Beefy, and Spark. Compare risk scores, analyze protocols, run due diligence &mdash; all through natural language.
+Search 1000+ DeFi vaults across 13 protocol modules and 12 chains, including Maple Finance and Kamino. Compare 0&ndash;10 risk scores, analyze protocols, run due diligence &mdash; all through natural language. Hosted surface: 24 tools, 3 resources, 4 prompts. No API key needed for the open tools.
 
 **No API key required. No installation needed.**
 
@@ -319,34 +319,38 @@ Once connected, try asking your AI assistant:
 
 ## Risk Scoring
 
-Philidor uses the **Vector Risk Framework v4.1** to decompose vault risk into three measurable vectors:
+Philidor uses the published **Vector Risk Framework** to decompose vault risk into four measurable vectors. See [the methodology](https://docs.philidor.io/docs/methodology).
 
 ```
-Final Score = 40% Asset + 40% Platform + 20% Governance
+Final Score = 30% Asset + 30% Platform & Strategy + 20% Control + 20% History
 ```
 
-### Asset Composition (40%)
+### Asset Composition (30%)
 
-Quality of underlying collateral. Blue-chip assets (ETH, USDC) score highest. Factors include oracle reliability, liquidity depth, and peg stability.
+Category-specific asset failure risk, evidence quality, and caps. Blue-chip assets (ETH, USDC) typically score highest. Factors include oracle reliability, liquidity depth, and peg stability.
 
-### Platform Code (40%)
+### Platform and Strategy (30%)
 
-Code maturity measured by:
+Code maturity, audits, strategy complexity, and dependency pressure:
 
 - **Lindy Score** &mdash; time-based safety (>2 years &asymp; 9/10)
 - **Audit Density** &mdash; number and quality of audits
 - **Dependency Risk** &mdash; multiplicative penalties for risky dependencies
 - **Incident Penalty** &mdash; caps score after security incidents
 
-### Governance (20%)
+### Control and Governance (20%)
 
-Exit window for users:
+Timelocks, immutability, and the depositor reaction window:
 
 | Control | Score |
 |---|---|
 | Immutable contract | 10/10 |
 | 7+ day timelock | 9/10 |
 | No timelock | 1/10 |
+
+### History (20%)
+
+Recent instability, unresolved incidents, and lifetime loss record. History is weighted like Control and Governance so chronic instability dampens an otherwise strong composite.
 
 ### Risk Tiers
 
@@ -365,7 +369,7 @@ Exit window for users:
 │  Claude / Cursor  │────▶│  Philidor MCP   │────▶│ Philidor API │
 │  Windsurf / etc.  │◀────│  Server         │◀────│              │
 └──────────────────┘     └─────────────────┘     └──────┬───────┘
-                          15 tools, 3 resources,         │
+                          24 tools, 3 resources,         │
                           4 prompts                      │
                                                    ┌────▼────┐
                                                    │ On-chain │
@@ -376,7 +380,7 @@ Exit window for users:
 - **Transport**: Streamable HTTP (remote) or stdio (local/Docker)
 - **API**: Calls the [Philidor Public API](https://api.philidor.io/v1/docs) &mdash; public analytics need no API key; policy attestations require an eligible API plan
 - **Stateless**: Fresh server instance per request, no session state
-- **Data**: 700+ vaults across Ethereum, Base, Arbitrum, Polygon, Optimism, and Avalanche
+- **Data**: 1000+ vaults across 13 protocol modules and 12 chains, including Maple Finance and Kamino (platform stats refreshed 2026-09-03)
 
 ---
 
