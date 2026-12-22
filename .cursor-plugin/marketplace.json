@@ -1,16 +1,16 @@
 {
   "name": "philidor",
   "owner": {
-    "name": "Philidor"
+    "name": "Philidor Labs"
   },
   "metadata": {
-    "description": "Philidor DeFi and RWA vault risk analytics for Cursor."
+    "description": "Philidor DeFi & RWA Risk Analytics for Cursor (1,000+ vaults, 24 free MCP tools)."
   },
   "plugins": [
     {
       "name": "philidor",
       "source": ".",
-      "description": "Read-only DeFi and RWA vault risk analytics from Philidor. Scores, tiers, lending markets, incidents, and loop-venue checks through the hosted MCP server. No API key."
+      "description": "Read-only DeFi & RWA risk analytics from Philidor across 1,000+ vaults, lending markets, and Ondo assets. 24 free Streamable HTTP MCP tools, no API key."
     }
   ]
 }

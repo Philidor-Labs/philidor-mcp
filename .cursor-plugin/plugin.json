@@ -1,18 +1,21 @@
 {
   "name": "philidor",
   "displayName": "Philidor",
-  "version": "0.1.0",
-  "description": "Read-only DeFi and RWA vault risk analytics from Philidor. Scores, tiers, lending markets, incidents, and loop-venue checks through the hosted MCP server. No API key.",
+  "version": "1.1.0",
+  "description": "Read-only DeFi & RWA risk analytics from Philidor across 1,000+ vaults, lending markets, and Ondo assets. 24 free Streamable HTTP MCP tools, no API key.",
   "author": {
-    "name": "Philidor",
+    "name": "Philidor Labs",
     "email": "contact@philidor.io"
   },
   "homepage": "https://philidor.io",
   "repository": "https://github.com/Philidor-Labs/philidor-mcp",
   "license": "MIT",
   "keywords": [
+    "finance",
     "defi",
+    "rwa",
     "vault risk",
+    "risk analytics",
     "morpho",
     "aave",
     "spark",
@@ -21,15 +24,21 @@
     "beefy",
     "maple",
     "kamino",
-    "rwa",
+    "ondo",
     "yield",
     "risk scoring",
     "mcp"
   ],
   "category": "integrations",
-  "tags": ["finance", "defi", "rwa"],
+  "tags": [
+    "finance",
+    "defi",
+    "rwa",
+    "risk-analytics"
+  ],
   "logo": "assets/logo.svg",
   "skills": [
+    "skills/philidor-mcp",
     "skills/vault-due-diligence",
     "skills/pre-deposit-safety-check",
     "skills/risk-adjusted-yield",

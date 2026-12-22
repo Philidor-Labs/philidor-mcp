@@ -1,0 +1,56 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "philidor",
+  "version": "1.1.0",
+  "description": "Read-only DeFi & RWA risk analytics across 1,000+ vaults, lending markets, and Ondo tokenized assets. 24 free MCP tools, no API key.",
+  "author": {
+    "name": "Philidor Labs",
+    "email": "contact@philidor.io",
+    "url": "https://philidor.io"
+  },
+  "homepage": "https://philidor.io",
+  "repository": "https://github.com/Philidor-Labs/philidor-mcp",
+  "license": "MIT",
+  "keywords": [
+    "defi",
+    "rwa",
+    "vault-risk",
+    "risk-analytics",
+    "morpho",
+    "aave",
+    "spark",
+    "compound",
+    "yearn",
+    "beefy",
+    "maple",
+    "kamino",
+    "ondo",
+    "yield",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Philidor",
+        "shortDescription": "DeFi & RWA vault risk scores, lending markets, and Ondo assets",
+        "longDescription": "Philidor is an independent, read-only DeFi and RWA risk analytics layer covering 1,000+ vaults ($41B+ TVL across 10 vault protocols, 23 curators, and 12 chains), lending markets (including Aave V4 spokes/hubs and Morpho Blue), Ondo Global Markets tokenized securities, and native asset assessments on Aptos, Sui, Noble, Stellar, and XRP Ledger. Every vault is scored 0-10 (Prime, Core, Edge) using Philidor's Vector Risk Framework (Asset Composition 30%, Platform & Strategy 30%, Control & Governance 20%, History & Incident Resilience 20%). Compare vaults, underwrite collateral/debt loop venues, inspect critical security incidents, and run deterministic policy compliance checks. Strictly read-only: Philidor holds no wallet, never accepts private keys or seeds, and prepares no transactions. Free to use with no API key required. Support: contact@philidor.io",
+        "developerName": "Philidor Labs",
+        "category": "Finance",
+        "capabilities": [
+          "READ"
+        ],
+        "websiteURL": "https://philidor.io",
+        "privacyPolicyURL": "https://philidor.io/legal/privacy",
+        "termsOfServiceURL": "https://philidor.io/legal/terms",
+        "defaultPrompt": [
+          "Find the safest USDC vaults on Ethereum and Base with at least $10M TVL.",
+          "Compare risk scores and vector breakdowns for the top 3 Morpho USDC vaults.",
+          "Check loop venue risk for borrowing USDC against wstETH on Aave.",
+          "List DeFi vaults that had critical security incidents in the last 365 days."
+        ],
+        "brandColor": "#0F172A",
+        "logoURL": "https://mcp.philidor.io/icon.png"
+      }
+    }
+  }
+}

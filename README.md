@@ -8,10 +8,9 @@
 [![MCP](https://img.shields.io/badge/MCP-Compatible-8A2BE2)](https://modelcontextprotocol.io)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org)
 [![Hosted](https://img.shields.io/badge/Hosted-mcp.philidor.io-green.svg)](https://mcp.philidor.io)
-[![smithery badge](https://smithery.ai/badge/philidor/defi)](https://smithery.ai/servers/philidor/defi)
 [![LobeHub](https://lobehub.com/badge/mcp/philidor-labs-philidor-mcp)](https://lobehub.com/mcp/philidor-labs-philidor-mcp)
 
-Search 700+ DeFi vaults across Morpho, Aave, Yearn, Beefy, and Spark. Compare risk scores, analyze protocols, run due diligence &mdash; all through natural language.
+Search 1,000+ DeFi & RWA vaults ($41B+ TVL across 10 protocols, 23 curators, and 12 chains), lending markets, and Ondo Global Markets tokenized assets. Compare risk scores, analyze protocols, run due diligence &mdash; all through natural language.
 
 **No API key required. No installation needed.**
 
@@ -122,7 +121,7 @@ npm start
 
 ## Tools
 
-15 standalone tools for vault discovery, risk analysis, lending markets, loop venue checks, policy attestations, and protocol research.
+The hosted MCP server (`https://mcp.philidor.io/api/mcp`) exposes **24 tools** (the 15 standalone stdio tools below plus 9 hosted-only tools covering Ondo Global Markets, native asset assessments & issuer financials, and structured access-refusal stubs).
 
 ### `check_policy`
 
@@ -265,6 +264,30 @@ Explain what a specific risk score means, including the tier, calculation method
 ### `list_vaults_with_incidents`
 
 List all vaults that had a recent critical incident (last 365 days). Sorted by TVL descending, then by recency. No parameters required.
+
+### Hosted-Only Tools (`https://mcp.philidor.io/api/mcp`)
+
+The following 9 additional tools are served by the hosted Streamable HTTP endpoint:
+
+#### Ondo Global Markets (4 tools)
+
+- **`list_ondo_assets`** &mdash; List the reconciled Ondo Global Markets issuer catalog and exact on-chain deployments (catalog membership is not a risk score).
+- **`get_ondo_asset`** &mdash; Get Ondo issuer metadata, observations, and exact deployment assessment links for a specific Ondo asset.
+- **`get_ondo_asset_stream`** &mdash; Get recent stream updates and market observations for an Ondo Global Markets asset.
+- **`get_ondo_asset_data`** &mdash; Get Ondo price history, dividends, multipliers, and per-chain reported supply.
+
+#### Native Asset Assessment & Issuer Financials (2 tools)
+
+- **`get_native_asset_assessment`** &mdash; Get native asset assessment data for registered Aptos, Sui, Noble, Stellar, or XRP Ledger tokens.
+- **`get_native_asset_financials`** &mdash; Get public issuer financials (AUM, NAV, source, and freshness) for registered Aptos, Sui, Noble, Stellar, or XRP Ledger tokens.
+
+#### Structured Access-Refusal Stubs (3 tools &mdash; Public Tier)
+
+On the public tier, these 3 tools return structured access refusals (with required plan and upgrade details) rather than gated family payloads:
+
+- **`list_baskets`** &mdash; Structured access refusal for the baskets family (does not return constituents or weights).
+- **`list_rwa`** &mdash; Structured access refusal for the RWA family (does not return coverage).
+- **`get_oracles`** &mdash; Structured access refusal for the oracles family (does not return freshness).
 
 ---
 
@@ -501,7 +524,10 @@ PHILIDOR_API_URL=http://localhost:3003 npm start
 - [Philidor CLI](https://github.com/Philidor-Labs/philidor-cli) &mdash; terminal-based vault intelligence
 - [API Documentation](https://api.philidor.io/v1/docs) &mdash; OpenAPI/Swagger docs
 - [Risk Methodology](https://app.philidor.io/methodology) &mdash; how scores are calculated
-- [Smithery](https://smithery.ai/servers/philidor/defi) &mdash; MCP server registry
+- [Glama](https://glama.ai/mcp/connectors/io.philidor/defi-vaults) &mdash; MCP connector directory
+- [Privacy Policy](https://philidor.io/legal/privacy) &mdash; data & privacy policy
+- [Terms of Service](https://philidor.io/legal/terms) &mdash; terms of service
+- Support: [contact@philidor.io](mailto:contact@philidor.io)
 - [Twitter](https://twitter.com/philidorlabs) &mdash; updates and announcements
 
 ## License

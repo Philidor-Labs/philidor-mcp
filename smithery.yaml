@@ -1,6 +1,12 @@
+# Philidor MCP Server — Smithery configuration (v1.1.0)
+# Note: Smithery discontinued its hosted stdio proxy on 31 October 2026 and now operates as a remote MCP directory.
+# Prefer publishing the hosted Streamable HTTP endpoint directly:
+#   npx @smithery/cli mcp publish "https://mcp.philidor.io/api/mcp" -n philidor/defi-vaults
+# This file is kept updated for local stdio compatibility.
+
 name: philidor-defi-vaults
-description: DeFi vault risk analytics - search vaults, compare risks, analyze protocols using Philidor's Vector Risk Framework
-version: 1.0.0
+description: Read-only DeFi & RWA risk analytics across 1,000+ vaults, lending markets, and Ondo assets using Philidor's Vector Risk Framework. No API key required.
+version: 1.1.0
 license: MIT
 author: Philidor Labs
 
