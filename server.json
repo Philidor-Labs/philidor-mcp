@@ -1,9 +1,26 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.philidor/defi-vaults",
-  "title": "Philidor DeFi Vault Risk Analytics",
-  "description": "Search 700+ DeFi vaults, compare risk scores, analyze protocols. No API key needed.",
-  "version": "1.0.0",
+  "title": "Philidor DeFi & RWA Risk Analytics",
+  "description": "Search 1,000+ DeFi & RWA vaults, risk scores, lending markets, and Ondo assets. No API key.",
+  "version": "1.1.0",
+  "websiteUrl": "https://philidor.io",
+  "icons": [
+    {
+      "src": "https://mcp.philidor.io/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://mcp.philidor.io/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Philidor-Labs/philidor-mcp",
     "source": "github"

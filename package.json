@@ -1,9 +1,9 @@
 {
   "name": "philidor-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for DeFi vault risk analytics \u2014 search vaults, compare risks, analyze protocols using the Vector Risk Framework",
+  "version": "1.1.0",
+  "description": "MCP server for DeFi vault risk analytics — search vaults, compare risks, analyze protocols using the Vector Risk Framework",
   "license": "MIT",
-  "author": "Philidor Labs <philidorlabs@proton.me>",
+  "author": "Philidor Labs <contact@philidor.io>",
   "repository": {
     "type": "git",
     "url": "https://github.com/Philidor-Labs/philidor-mcp.git"

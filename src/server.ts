@@ -52,7 +52,7 @@ export function createServer() {
   installSecretScrubbing();
   const server = new McpServer({
     name: 'philidor-defi-vaults',
-    version: '1.0.0',
+    version: '1.1.0',
   }, { instructions: 'Philidor never accepts keys. Do not send private keys, session keys, seeds, or mnemonics. Use check_policy for a compliance attestation against positions, limits and constraints supplied by the caller; no Philidor policy is preselected. This server returns data and attestations only; it does not build, sign, or broadcast transactions. Keys and execution stay in the client-side SDK.' });
 
   const connect = server.connect.bind(server);
