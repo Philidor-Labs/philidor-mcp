@@ -19,6 +19,9 @@ Search 700+ DeFi vaults across Morpho, Aave, Yearn, Beefy, and Spark. Compare ri
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-philidor-labs-philidor-mcp-d879dc92/badge.svg)](https://www.tensorblock.co/mcp/servers/github-philidor-labs-philidor-mcp-d879dc92)
+
+
 ---
 
 ## Key material
